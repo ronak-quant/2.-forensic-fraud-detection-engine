@@ -34,6 +34,14 @@ A real-time, zero-dependency Python web application designed to audit corporate 
    python fraud_software.py
    ```
 3. The interactive dashboard automatically opens in your default browser at `http://127.0.0.1:8080`.
+4. ## 📊 Live Interactive Dashboard
+
+### Executive KPI & Departmental Fraud Exposure
+![Dashboard Overview](dashboard_overview.png)
+
+### Real-Time Transaction Audit Log & Red Flags
+![Transaction Audit Log](audit_log_table.png)
+
 
 ---
 
